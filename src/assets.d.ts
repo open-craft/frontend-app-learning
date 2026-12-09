@@ -4,3 +4,10 @@ declare module '*.png' {
   const content: string;
   export default content;
 }
+
+// PROTOTYPE ONLY: the shared problem renderer ships its layout CSS as a file, next
+// to its JS. See src/prototype-problem-app/README.md.
+declare module '*.css' {
+  const content: string;
+  export default content;
+}

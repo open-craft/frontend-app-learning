@@ -1,6 +1,9 @@
 import { EnvironmentTypes, SiteConfig, footerApp, headerApp, shellApp } from '@openedx/frontend-base';
 
 import { learningApp } from './src';
+// PROTOTYPE ONLY: one chromeless route that a problem block can embed in an
+// iframe. See src/prototype-problem-app/README.md. Remove this app to turn it off.
+import prototypeProblemApp from './src/prototype-problem-app/app';
 
 import '@openedx/frontend-base/shell/style';
 
@@ -19,6 +22,7 @@ const siteConfig: SiteConfig = {
     headerApp,
     footerApp,
     learningApp,
+    prototypeProblemApp,
   ],
   // The other apps Learning links to, where Tutor's development mode serves them.
   externalRoutes: [
