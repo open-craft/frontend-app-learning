@@ -15,6 +15,7 @@ import genericMessages from '../generic/messages';
 import messages from './messages';
 import LoadedTabPage from './LoadedTabPage';
 import { setCallToActionToast } from '../course-home/data/slice';
+import { useCourseTheme } from '../course-home/data/hooks';
 import LaunchCourseHomeTourButton from '../product-tours/newUserCourseHomeTour/LaunchCourseHomeTourButton';
 
 const TabPage = (props) => {
@@ -38,6 +39,8 @@ const TabPage = (props) => {
     start,
     title,
   } = useModel('courseHomeMeta', courseId);
+
+  useCourseTheme(courseId);
 
   if (courseStatus === 'denied') {
     const redirectUrl = getAccessDeniedRedirectUrl(courseId, activeTabSlug, courseAccess, start);
